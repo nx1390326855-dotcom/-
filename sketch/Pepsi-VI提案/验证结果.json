@@ -1,0 +1,15 @@
+{
+  "zip_integrity": "passed",
+  "json_references": "passed",
+  "unique_layer_ids": "passed",
+  "native_layers": {
+    "page": 1,
+    "artboard": 10,
+    "text": 104,
+    "rectangle": 52,
+    "oval": 20,
+    "shapePath": 33
+  },
+  "sketch_app_open": "not run: macOS Sketch unavailable",
+  "preview": "Chromium SVG render passed"
+}
